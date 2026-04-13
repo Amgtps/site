@@ -412,6 +412,23 @@
     function initEmbeddedMessaging() {
       try {
         embeddedservice_bootstrap.settings.language = 'en_US';
+
+        window. addEventListener("onEmbeddedMessagingReady", () => {
+          console. log (Received the onEmbeddedMessagingReady event_") ;
+            embeddedservice_bootstrap. prechatAPI. setVisiblePrechatFields({ "emailId": "test" });
+        });
+        window. addEventListener("onEmbeddedMessagingReady", () => {
+          console. log (Received the onEmbeddedMessagingReady event_") ;
+            embeddedservice_bootstrap. prechatAPI. setVisiblePrechatFields({ "fname": "test" });
+        });
+        window. addEventListener("onEmbeddedMessagingReady", () => {
+          console. log (Received the onEmbeddedMessagingReady event_") ;
+            embeddedservice_bootstrap. prechatAPI. setVisiblePrechatFields({ "lname": "test" });
+        });
+
+
+
+        
         embeddedservice_bootstrap.init(
           '00D4P0000010V0m',
           'Github',
